@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+transformers
+torch
+huggingface-hub
+sqlparse
+python-dotenv
+pydantic
